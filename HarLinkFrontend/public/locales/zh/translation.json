@@ -1,0 +1,6 @@
+{
+  "test": "哈囉 {{name}}",
+  "content": {
+    "Header": "標題"
+  }
+}

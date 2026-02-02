@@ -1,0 +1,9 @@
+{
+  "test": "Hello {{name}}",
+  "keyWithCount_one": "{{count}} item",
+  "keyWithCount_other": "{{count}} items",
+  "key1_interval": "(1)[one item];(2-7)[a few items];(7-inf)[a lot of items]",
+  "content": {
+    "Header": "title"
+  }
+}

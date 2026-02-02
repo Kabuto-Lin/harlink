@@ -1,0 +1,81 @@
+@layer tailwind-base, primereact, tailwind-utilities;
+
+/* IMPORTANT: In "styled" mode you must add the PrimeReact Theme here. Do NOT include in "unstyled" mode */
+@import 'primereact/resources/themes/lara-light-blue/theme.css';
+
+@layer tailwind-base {
+  @tailwind base;
+}
+
+@layer tailwind-utilities {
+  @tailwind components;
+  @tailwind utilities;
+
+  @layer utilities {
+    .scrollbar {
+      overflow-y: overlay;
+      &::-webkit-scrollbar {
+        width: 10px;
+      }
+      &::-webkit-scrollbar-button {
+        background: transparent;
+        border-radius: 4px;
+      }
+      &::-webkit-scrollbar-track-piece {
+        background: transparent;
+      }
+      &::-webkit-scrollbar-thumb {
+        border-radius: 4px;
+        background-color: rgba(0, 0, 0, 0.4);
+        border: 1px solid slategrey;
+      }
+      &::-webkit-scrollbar-track {
+        box-shadow: transparent;
+      }
+    }
+
+    .tooltip {
+      position: relative;
+      display: inline-block;
+
+      /* 隱藏 span */
+      span {
+        width: 120px;
+        background-color: red;
+        color: #fff;
+        text-align: center;
+        border-radius: 6px;
+        padding: 5px 0;
+        position: absolute;
+        z-index: 1;
+        bottom: 150%;
+        left: 50%;
+        margin-left: -60px;
+        opacity: 0;
+        pointer-events: none; /* 避免影響其他欄位 */
+        transition: opacity 1s;
+      }
+
+      /* 設置 FontAwesomeIcon 的 hover 顯示 span */
+      .icon:hover + span {
+        opacity: 1;
+      }
+
+      /* Tooltip 箭頭 */
+      span::after {
+        content: '';
+        position: absolute;
+        top: 100%;
+        left: 50%;
+        margin-left: -5px;
+        border-width: 5px;
+        border-style: solid;
+        border-color: red transparent transparent transparent;
+      }
+    }
+
+    select > option[data-even='false'] {
+      background-color: #e5e7eb; /* Tailwind 的 bg-gray-200 */
+    }
+  }
+}

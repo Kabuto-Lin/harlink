@@ -1,0 +1,27 @@
+# ---- 通用 ----
+*.log
+*.tmp
+*.db
+*.bak
+
+# ---- Node / React ----
+node_modules/
+dist/
+build/
+.cache/
+
+# ---- .NET ----
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ---- 系統檔 ----
+.DS_Store
+Thumbs.db
+
+# ---- 暫存垃圾檔 ----
+zTmp/
+*.pdf
